@@ -553,7 +553,7 @@
                 text-align: center;
                 color: #000;
             }
-            button, .btn-danger, .btn-primary, .btn-whatsapp, .btn-email, .btn-print, .btn-edit, .btn-group-action {
+            button, .btn-danger, .btn-primary, .btn-whatsapp, .btn-email, .btn-print, .btn-edit, .btn-group-action, .app-footer {
                 display: none !important;
             }
         }
@@ -933,6 +933,51 @@
             text-align: left !important;
             font-size: 0.88rem;
         }
+
+        /* --- Footer --- */
+        .app-footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 30px 0 12px 0;
+            padding: 15px 10px 0 10px;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-link {
+            text-decoration: none;
+            color: #555;
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .footer-link:hover {
+            color: #222;
+        }
+
+        .btn-coffee {
+            text-decoration: none;
+            background-color: #0070ba;
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            box-shadow: 0 2px 4px rgba(0, 112, 186, 0.25);
+            transition: background-color 0.2s, transform 0.15s;
+        }
+
+        .btn-coffee:hover {
+            background-color: #005ea6;
+            transform: translateY(-1px);
+        }
     </style>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
@@ -1073,26 +1118,37 @@
                 <button class="btn-close" onclick="closeGuideModal(event)">&times;</button>
             </div>
             <div class="modal-body">
-                <h3>1. Setup Iniziale o Importazione da FIDAL</h3>
-                <p>Inserisci i pettorali degli atleti separati da virgola (es. <code>1, 2, 5, 10</code>), oppure clicca su <strong>Importa da FIDAL</strong> per incollare il link di un meeting FIDAL (Risultati/Start List o Iscrizioni), selezionare gara e serie, togliere eventuali assenti e caricare subito pettorali, nomi e parametri pronti allo START.</p>
+                <h3>1. Setup Manuale</h3>
+                <p>Inserisci i pettorali degli atleti separati da virgola (es. <code>1, 2, 5, 10</code>), imposta distanza, lunghezza pista (400m/200m, oppure attiva <strong>Gara con siepi</strong> per 2000m/3000m scegliendo riviera interna o esterna), data, ora e meeting, quindi clicca su <strong>Crea</strong>.</p>
 
-                <h3>2. Avvio Gara</h3>
+                <h3>2. Importazione Automatica da FIDAL</h3>
+                <ul>
+                    <li>Clicca su <strong>Importa da FIDAL</strong> e incolla il link di un meeting FIDAL (Home, <em>Risultati / Start List</em>, <em>Iscrizioni</em> oppure direttamente una singola gara <code>GaraXXX.html</code>). Il link viene ricordato automaticamente tra una serie e l'altra.</li>
+                    <li>Di default vengono filtrate le gare di mezzofondo e fondo (<strong>&ge; 600m</strong>, siepi e marcia); puoi spuntare <em>"Mostra tutte le corse"</em> per vedere l'elenco completo o passare da <em>Start List / Risultati</em> a <em>Iscrizioni</em>.</li>
+                    <li>Seleziona gara e <strong>Serie</strong>: distanza, pista (200m indoor / 400m outdoor), siepi, data, ora, pettorali e nomi vengono compilati automaticamente.</li>
+                    <li>Deseleziona eventuali atleti assenti (DNS) e clicca <strong>Carica Gara (pronta allo START)</strong> per avviare subito la dashboard di gara con nomi e pettorali gi&agrave; pronti.</li>
+                </ul>
+
+                <h3>3. Avvio Gara</h3>
                 <p>Clicca sul bottone <strong>START</strong> in alto per avviare il cronometro e sbloccare le schede degli atleti.</p>
 
-                <h3>3. Gestione Giri e Segnalazioni</h3>
+                <h3>4. Gestione Giri e Segnalazioni</h3>
                 <ul>
                     <li><strong>Scheda Atleta:</strong> Clicca sulla scheda di un singolo atleta al suo passaggio sul traguardo per scalare un giro e registrare il tempo. Tramite il bottone "Ritira Atleta" &egrave; possibile segnare un atleta come ritirato (DNF).</li>
                     <li><strong>Tutti -1 Giro:</strong> Usa questo bottone nell'header se un gruppo compatto transita sul traguardo, scaler&agrave; un giro a tutti gli atleti attivi.</li>
                     <li><strong>Preavviso Campana:</strong> A -2 giri dalla fine, la scheda dell'atleta lampegger&agrave; di <span style="color: #e67e22; font-weight: bold;">arancione</span>.</li>
-                    <li><strong>Campana:</strong> All'ultimo giro, la scheda dell'atleta lampegger&agrave; di <span style="color: #27ae60; font-weight: bold;">verde</span>. Inoltre suoner&agrave; un avviso acustico (attivabile/disattivabile dal tasto "ATTIVO/MUTO").</li>
+                    <li><strong>Campana:</strong> All'ultimo giro, la scheda dell'atleta lampegger&agrave; di <span style="color: #e74c3c; font-weight: bold;">rosso</span>. Inoltre suoner&agrave; un avviso acustico (attivabile/disattivabile dal tasto "ATTIVO/MUTO").</li>
                 </ul>
 
-                <h3>4. Funzioni Extra</h3>
+                <h3>5. Funzioni Extra</h3>
                 <ul>
                     <li><strong>Visuale Mobile:</strong> Clicca sul tasto "Visuale mobile" nell'header in alto per impilare il log eventi e la griglia degli atleti. Ideale per l'uso su schermi piccoli (es. smartphone).</li>
-                    <li><strong>Storico Gare / Dettaglio Giri:</strong> Permette di consultare i tempi sul giro e le gare archiviate.</li>
+                    <li><strong>Storico Gare / Dettaglio Giri:</strong> Permette di consultare i tempi sul giro e le gare archiviate (inclusi i nomi importati da FIDAL).</li>
                     <li><strong>Condivisione e Stampa:</strong> Cliccando su "Mostra Classifica", potrai visualizzare i risultati. Da l&igrave; avrai la possibilit&agrave; di <strong>Stampare</strong> il referto, condividerlo via <strong>WhatsApp</strong> o <strong>Email</strong>, o generare un <strong>QR Code</strong> (ottimo anche offline).</li>
                 </ul>
+
+                <h3>6. Supporta il Progetto</h3>
+                <p style="margin-bottom: 0;">Contagiri Atletica &egrave; gratuito e open-source. Se ti &egrave; utile in pista e vuoi supportarne lo sviluppo, puoi <a href="https://paypal.me/MMircoli" target="_blank" rel="noopener noreferrer" style="color: #0070ba; font-weight: bold;">offrirmi un caff&egrave; su PayPal &#9749;</a>.</p>
             </div>
             <div class="modal-footer">
                 <button class="btn-primary" onclick="closeGuideModal(event)">Ho capito</button>
@@ -1221,13 +1277,16 @@
     </div>
 
 
-    <!-- Footer with GitHub Link -->
-    <div style="text-align: center; margin: 30px 0 10px 0; padding-top: 15px; border-top: 1px solid #eee;">
-        <a href="https://github.com/enigmista91/lapcounter" target="_blank" style="text-decoration: none; color: #555; display: inline-flex; align-items: center; font-size: 0.9rem; font-weight: 500;">
+    <!-- Footer with GitHub & Support Links -->
+    <div class="app-footer">
+        <a href="https://github.com/enigmista91/lapcounter" target="_blank" rel="noopener noreferrer" class="footer-link">
             <svg style="width: 20px; height: 20px; margin-right: 8px;" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
             </svg>
             Progetto su GitHub
+        </a>
+        <a href="https://paypal.me/MMircoli" target="_blank" rel="noopener noreferrer" class="btn-coffee" title="Supporta il progetto offrendomi un caffè su PayPal">
+            <span aria-hidden="true">&#9749;</span> Offrimi un caff&egrave;
         </a>
     </div>
 
