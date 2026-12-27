@@ -6,6 +6,12 @@ L'interfaccia intuitiva consente a giudici o allenatori di monitorare più atlet
 
 ## ✨ Funzionalità Principali
 
+- **Importazione Automatica da FIDAL**:
+  - Inserendo il link di un meeting FIDAL (Home, *Risultati / Start List*, *Iscrizioni* o direttamente una singola gara `GaraXXX.html`), l'app recupera automaticamente le gare di mezzofondo (filtrate di default da **600m in su**, siepi e marcia, con opzione per mostrare tutte le corse).
+  - Riconoscimento automatico delle **Serie / Batterie** (escludendo il riepilogo finale), orari, data, tipo pista (200m se indoor / 400m se outdoor) e gare con siepi.
+  - Anteprima dei pettorali con **Nome e Cognome** dell'atleta e spunta rapida per escludere eventuali assenti (DNS) prima di caricare la gara pronta allo **START**.
+  - Supporto completo dei nomi atleti importati su schede gara, classifica, dettaglio giri, stampa, QR Code, WhatsApp ed Email.
+  - Il link del meeting viene memorizzato localmente (`localStorage`) per passare rapidamente da una serie all'altra senza reincollarlo.
 - **Configurazione Gara**:
   - Supporto per **Gare con Siepi** (Steeplechase), con gestione opzionale di Fossa Interna (390m di sviluppo pista) e Fossa Esterna (410m di sviluppo pista).
   - Inserimento dei pettorali degli atleti partecipanti (separati da virgola).
@@ -72,7 +78,8 @@ Essendo un'applicazione client-side (senza backend dedicato), l'utilizzo è imme
 - **UI/Struttura**: HTML5
 - **Stilizzazione**: CSS in linea / StyleSheet interno (Colori flat pastello, modalità Responsive parziale, interazioni base).
 - **Logica**: Vanilla JavaScript (Ottimizzazione ad alte prestazioni del timer tramite `requestAnimationFrame`, manipolazione DOM, elaborazione array atleti, stato dinamico a singola pagina, generazione suoni tramite Web Audio API).
-- **Deploy Automatico**: Integrazione con GitHub Actions per il deploy FTP automatico a ogni aggiornamento del branch principale.
+- **Proxy Importazione FIDAL**: Micro-proxy PHP (`fidal-proxy.php`) deployato accanto a `garav2.html` con whitelist rigorosa ristretta ai soli URL `https://www.fidal.it/risultati/...` per superare il blocco CORS in sicurezza.
+- **Deploy Automatico**: Integrazione con GitHub Actions per il deploy FTP automatico (`garav2.html` e `fidal-proxy.php`) a ogni aggiornamento del branch principale.
 
 ## 📄 Licenza / Note
 
