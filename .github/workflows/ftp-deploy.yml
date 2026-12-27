@@ -17,6 +17,7 @@ jobs:
       run: |
         mkdir dist
         cp garav2.html dist/
+        cp fidal-proxy.php dist/
 
     - name: 📂 Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.5

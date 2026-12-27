@@ -232,6 +232,17 @@
             margin-top: 4px;
         }
 
+        .runner-name {
+            font-size: 0.7rem;
+            color: #555;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+            margin-top: 2px;
+            line-height: 1.15;
+        }
+
         .runner-card.bell-lap-warning {
             background-color: #f39c12;
             border-color: #e67e22;
@@ -239,7 +250,8 @@
             animation: pulse-orange 2s infinite;
         }
 
-            .runner-card.bell-lap-warning .runner-laps {
+            .runner-card.bell-lap-warning .runner-laps,
+            .runner-card.bell-lap-warning .runner-name {
                 color: #ffe;
             }
 
@@ -250,7 +262,8 @@
             animation: pulse 2s infinite;
         }
 
-            .runner-card.last-lap .runner-laps {
+            .runner-card.last-lap .runner-laps,
+            .runner-card.last-lap .runner-name {
                 color: #ffe;
             }
 
@@ -633,6 +646,293 @@
             background-color: #f9f9f9;
             border-radius: 0 0 8px 8px;
         }
+
+        /* --- Importatore FIDAL --- */
+        .btn-fidal {
+            background-color: #16a085;
+            margin-left: 10px;
+        }
+
+        .btn-secondary {
+            background-color: #7f8c8d;
+        }
+
+        .modal-content.modal-wide {
+            max-width: 680px;
+            width: 94%;
+        }
+
+        .fidal-url-row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .fidal-url-row input {
+            flex: 1;
+            min-width: 220px;
+            padding: 8px 10px;
+        }
+
+        .fidal-status {
+            padding: 10px 12px;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            margin-bottom: 12px;
+        }
+
+        .fidal-status.info {
+            background-color: #eaf4fc;
+            color: #1f618d;
+            border: 1px solid #aed6f1;
+        }
+
+        .fidal-status.warn {
+            background-color: #fef9e7;
+            color: #9a7d0a;
+            border: 1px solid #f9e79f;
+        }
+
+        .fidal-status.error {
+            background-color: #fdedec;
+            color: #a93226;
+            border: 1px solid #f5b7b1;
+        }
+
+        .fidal-meeting-banner {
+            background-color: #f8f9fa;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            padding: 10px 12px;
+            margin-bottom: 12px;
+        }
+
+        .fidal-meeting-title {
+            font-weight: bold;
+            font-size: 1rem;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .fidal-meeting-meta {
+            font-size: 0.82rem;
+            color: #666;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .fidal-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            background-color: #d6eaf8;
+            color: #1b4f72;
+        }
+
+        .fidal-badge.steeple {
+            background-color: #fdebd0;
+            color: #935116;
+        }
+
+        .fidal-source-switch {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .fidal-source-btn {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+            font-size: 0.78rem;
+            padding: 4px 10px;
+            border: 1px solid #ccc;
+        }
+
+        .fidal-source-btn.active {
+            background-color: #2c3e50;
+            color: white;
+            border-color: #2c3e50;
+        }
+
+        .fidal-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+        }
+
+        .fidal-toolbar label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: normal;
+            font-size: 0.85rem;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .fidal-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            max-height: 320px;
+            overflow-y: auto;
+        }
+
+        .fidal-race-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            background-color: #fff;
+            border: 1px solid #d5dbdb;
+            border-radius: 6px;
+            cursor: pointer;
+            text-align: left;
+            color: var(--text-color);
+            font-weight: normal;
+            width: 100%;
+        }
+
+        .fidal-race-item:hover {
+            border-color: #16a085;
+            background-color: #f4fbf9;
+            opacity: 1;
+        }
+
+        .fidal-race-name {
+            font-weight: bold;
+            font-size: 0.92rem;
+        }
+
+        .fidal-series-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+
+        .fidal-series-pill {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+            border: 1px solid #bdc3c7;
+            padding: 6px 10px;
+            font-size: 0.82rem;
+            border-radius: 6px;
+        }
+
+        .fidal-series-pill.active {
+            background-color: #16a085;
+            color: white;
+            border-color: #138d75;
+        }
+
+        .fidal-params-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 8px;
+            background-color: #f8f9fa;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            padding: 10px;
+            margin-bottom: 12px;
+        }
+
+        .fidal-params-grid .input-group input,
+        .fidal-params-grid .input-group select {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .fidal-athletes-box {
+            border: 1px solid #d5dbdb;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .fidal-athletes-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 10px;
+            background-color: #f2f4f4;
+            border-bottom: 1px solid #d5dbdb;
+            font-size: 0.85rem;
+        }
+
+        .fidal-athletes-actions {
+            display: flex;
+            gap: 6px;
+        }
+
+        .fidal-mini-btn {
+            background-color: #7f8c8d;
+            color: white;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+        }
+
+        .fidal-athletes-list {
+            max-height: 220px;
+            overflow-y: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 4px;
+            padding: 8px;
+        }
+
+        .fidal-athlete-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.84rem;
+            font-weight: normal;
+            margin: 0;
+        }
+
+        .fidal-athlete-row:hover {
+            background-color: #f4fbf9;
+        }
+
+        .fidal-athlete-bib {
+            font-weight: bold;
+            color: var(--primary-color);
+            min-width: 34px;
+        }
+
+        .fidal-athlete-name {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 1;
+        }
+
+        .modal-footer-split {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .lb-athlete {
+            text-align: left !important;
+            font-size: 0.88rem;
+        }
     </style>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
@@ -655,6 +955,116 @@
         </div>
     </div>
 
+    <!-- Modal Importa da FIDAL -->
+    <div id="fidal-modal" class="modal-overlay hidden" onclick="closeFidalModal(event)">
+        <div class="modal-content modal-wide" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h2>Importa Gara da FIDAL</h2>
+                <button class="btn-close" onclick="closeFidalModal(event)">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="fidal-url-row">
+                    <input type="url" id="fidal-url-input" placeholder="Incolla link meeting o gara FIDAL (es. https://www.fidal.it/risultati/2026/...)" onkeydown="if(event.key==='Enter'){loadFidalFromInput(false);}">
+                    <button class="btn-primary" style="background-color: #16a085;" onclick="loadFidalFromInput(false)">Carica</button>
+                    <button class="btn-secondary" id="fidal-refresh-btn" onclick="loadFidalFromInput(true)" title="Ricarica i dati live da FIDAL">Aggiorna</button>
+                </div>
+
+                <div id="fidal-status" class="fidal-status info hidden"></div>
+
+                <!-- Step 1: Elenco gare del meeting -->
+                <div id="fidal-step-races" class="hidden">
+                    <div class="fidal-meeting-banner">
+                        <div id="fidal-meeting-title" class="fidal-meeting-title"></div>
+                        <div class="fidal-meeting-meta">
+                            <div>
+                                <span id="fidal-meeting-org"></span>
+                                <span id="fidal-meeting-track-badge" class="fidal-badge"></span>
+                            </div>
+                            <div class="fidal-source-switch">
+                                <button type="button" id="fidal-src-risultati" class="fidal-source-btn active" onclick="switchFidalSource('risultati')">Start List / Risultati</button>
+                                <button type="button" id="fidal-src-iscrizioni" class="fidal-source-btn" onclick="switchFidalSource('iscrizioni')">Iscrizioni</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fidal-toolbar">
+                        <label>
+                            <input type="checkbox" id="fidal-show-all-races" onchange="renderFidalRaceList()">
+                            Mostra tutte le corse (includi velocit&agrave;, ostacoli e staffette)
+                        </label>
+                        <span id="fidal-races-count" style="color: #666;"></span>
+                    </div>
+
+                    <div id="fidal-race-list" class="fidal-list"></div>
+                </div>
+
+                <!-- Step 2: Selezione serie, parametri e anteprima pettorali -->
+                <div id="fidal-step-series" class="hidden">
+                    <div class="fidal-toolbar" style="margin-bottom: 12px;">
+                        <button type="button" class="btn-secondary" id="fidal-back-to-races" onclick="backToFidalRaces()" style="padding: 5px 10px; font-size: 0.82rem;">&larr; Elenco gare</button>
+                        <strong id="fidal-selected-race-title" style="color: #2c3e50;"></strong>
+                    </div>
+
+                    <div id="fidal-series-pills" class="fidal-series-pills"></div>
+
+                    <div class="fidal-params-grid">
+                        <div class="input-group">
+                            <label>Distanza (m)</label>
+                            <input type="number" id="fidal-param-distance" step="100" oninput="onFidalDistanceChange()">
+                        </div>
+                        <div class="input-group">
+                            <label>Pista</label>
+                            <select id="fidal-param-track">
+                                <option value="400">400m</option>
+                                <option value="200">200m</option>
+                            </select>
+                        </div>
+                        <div class="input-group hidden" id="fidal-param-steeple-wrap">
+                            <label>Siepi / Riviera</label>
+                            <div style="display: flex; align-items: center; gap: 6px;">
+                                <input type="checkbox" id="fidal-param-steeple" onchange="onFidalSteepleToggle()" style="width: auto;">
+                                <select id="fidal-param-riviera" disabled>
+                                    <option value="interna">Interna (390m)</option>
+                                    <option value="esterna">Esterna (410m)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Data</label>
+                            <input type="date" id="fidal-param-date">
+                        </div>
+                        <div class="input-group">
+                            <label>Ora</label>
+                            <input type="time" id="fidal-param-time">
+                        </div>
+                        <div class="input-group" style="grid-column: 1 / -1;">
+                            <label>Etichetta Meeting / Gara</label>
+                            <input type="text" id="fidal-param-meeting" placeholder="Nome meeting e serie">
+                        </div>
+                    </div>
+
+                    <div class="fidal-athletes-box">
+                        <div class="fidal-athletes-header">
+                            <span id="fidal-selected-count"><strong>0</strong> atleti selezionati</span>
+                            <div class="fidal-athletes-actions">
+                                <button type="button" class="fidal-mini-btn" onclick="toggleAllFidalAthletes(true)">Tutti</button>
+                                <button type="button" class="fidal-mini-btn" onclick="toggleAllFidalAthletes(false)">Nessuno</button>
+                            </div>
+                        </div>
+                        <div id="fidal-athletes-list" class="fidal-athletes-list"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer modal-footer-split">
+                <button type="button" class="btn-secondary" onclick="closeFidalModal(event)">Chiudi</button>
+                <div id="fidal-confirm-actions" class="hidden" style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button type="button" class="btn-edit" style="padding: 6px 12px; font-size: 0.88rem;" onclick="applyFidalSelection(false)">Compila solo i campi</button>
+                    <button type="button" class="btn-start" style="padding: 6px 14px;" onclick="applyFidalSelection(true)">Carica Gara (pronta allo START)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
 <!-- Modal Guida all'uso -->
     <div id="guide-modal" class="modal-overlay hidden" onclick="closeGuideModal(event)">
         <div class="modal-content" onclick="event.stopPropagation()">
@@ -663,8 +1073,8 @@
                 <button class="btn-close" onclick="closeGuideModal(event)">&times;</button>
             </div>
             <div class="modal-body">
-                <h3>1. Setup Iniziale</h3>
-                <p>Inserisci i pettorali degli atleti separati da virgola (es. <code>1, 2, 5, 10</code>). Imposta la distanza totale e la lunghezza della pista. Clicca su <strong>Crea</strong> per generare la gara.</p>
+                <h3>1. Setup Iniziale o Importazione da FIDAL</h3>
+                <p>Inserisci i pettorali degli atleti separati da virgola (es. <code>1, 2, 5, 10</code>), oppure clicca su <strong>Importa da FIDAL</strong> per incollare il link di un meeting FIDAL (Risultati/Start List o Iscrizioni), selezionare gara e serie, togliere eventuali assenti e caricare subito pettorali, nomi e parametri pronti allo START.</p>
 
                 <h3>2. Avvio Gara</h3>
                 <p>Clicca sul bottone <strong>START</strong> in alto per avviare il cronometro e sbloccare le schede degli atleti.</p>
@@ -733,6 +1143,7 @@
                 <input type="text" id="race-meeting" placeholder="Opzionale">
             </div>
             <button class="btn-primary" onclick="initRace()">Crea</button>
+            <button class="btn-fidal" onclick="openFidalModal()">Importa da FIDAL</button>
             <button class="btn-edit" onclick="showArchive()" style="margin-left: 10px;">Storico Gare</button>
             <button class="btn-primary" onclick="openGuideModal()" style="margin-left: 10px; background-color: #2ecc71;">Guida all'uso</button>
         </div>
@@ -790,6 +1201,7 @@
                 <tr>
                     <th>Pos</th>
                     <th>Pettorale</th>
+                    <th id="lb-th-athlete" class="hidden">Atleta</th>
                     <th>Giri</th>
                     <th>Tempo</th>
                     <th>Distacco</th>
@@ -829,7 +1241,28 @@
         }
 
         let raceConfig = { runners: [], totalLaps: 0, logs: [], date: null, dist: 0, type: 0 };
+        let importedAthletesMap = {};
         let bellEnabled = true;
+
+        function escapeHtml(str) {
+            return String(str == null ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function formatRunnerLabel(runner) {
+            return runner.name ? `Pettorale ${runner.id} (${runner.name})` : `Pettorale ${runner.id}`;
+        }
+
+        function renderRaceInfoHeader(config) {
+            const raceInfoEl = document.getElementById('race-info');
+            const datePart = `${config.raceDate || 'non inserito'}${config.raceTime ? ' ' + config.raceTime : ''}`;
+            const meetingPart = config.raceMeeting || 'non inserito';
+            raceInfoEl.innerHTML = `<b>${escapeHtml(config.dist)}m</b> (${escapeHtml(config.totalLaps)} passaggi, pista ${escapeHtml(config.type)}m) | <b>Data:</b> ${escapeHtml(datePart)} | <b>Meeting:</b> ${escapeHtml(meetingPart)}`;
+        }
         let lastBellTime = 0;
         let audioCtx = null;
 
@@ -1005,7 +1438,17 @@
             bibsArray.sort((a, b) => parseInt(a) - parseInt(b));
 
             raceConfig.totalLaps = calculatedLaps;
-            raceConfig.runners = bibsArray.map(bib => ({ id: bib, lapsDone: 0, finished: false, lapTimes: [] }));
+            raceConfig.runners = bibsArray.map(bib => {
+                const imported = importedAthletesMap[bib];
+                return {
+                    id: bib,
+                    name: imported && imported.name ? imported.name : '',
+                    club: imported && imported.club ? imported.club : '',
+                    lapsDone: 0,
+                    finished: false,
+                    lapTimes: []
+                };
+            });
             raceConfig.logs = [];
             raceConfig.date = new Date().toISOString();
             raceConfig.dist = distInput;
@@ -1017,7 +1460,7 @@
             raceConfig.raceTime = raceTimeInput;
             raceConfig.raceMeeting = raceMeetingInput;
 
-            document.getElementById('race-info').innerHTML = `<b>${distInput}m</b> (${calculatedLaps} passaggi) | <b>Data:</b> ${raceDateInput || 'non inserito'} ${raceTimeInput ? raceTimeInput : ''} | <b>Meeting:</b> ${raceMeetingInput || 'non inserito'}`;
+            renderRaceInfoHeader(raceConfig);
             document.getElementById('setup-panel').classList.add('hidden');
             document.getElementById('active-race-header').classList.remove('hidden');
             document.getElementById('race-interface').classList.remove('hidden');
@@ -1078,6 +1521,14 @@
                 numberSpan.className = 'runner-number';
                 numberSpan.textContent = runner.id;
                 btn.appendChild(numberSpan);
+
+                if (runner.name) {
+                    const nameDiv = document.createElement('div');
+                    nameDiv.className = 'runner-name';
+                    nameDiv.textContent = runner.name;
+                    nameDiv.title = runner.club ? `${runner.name} (${runner.club})` : runner.name;
+                    btn.appendChild(nameDiv);
+                }
 
                 if (runner.lapsDone > 0) {
                     const distanceDiv = document.createElement('div');
@@ -1252,16 +1703,15 @@
             list.insertBefore(li, list.firstChild);
         }
 
-                function generateQRCode() {
-            if (!raceConfig || !raceConfig.runners || raceConfig.runners.length === 0) {
-                alert("Nessuna gara attiva da condividere!");
-                return;
-            }
+        function buildShareSummaryText(useMarkdown, includeNames) {
+            const dist = raceConfig.dist || document.getElementById('distance').value || 'sconosciuta';
+            const titleLine = raceConfig.raceMeeting
+                ? `Classifica Gara ${dist}m - ${raceConfig.raceMeeting}`
+                : `Classifica Gara ${dist}m`;
+            let message = useMarkdown ? `*${titleLine}*\n\n` : `${titleLine}\n\n`;
 
-            const distInput = document.getElementById('distance').value;
-            let message = `Classifica Gara ${distInput}m\n\n`;
-
-            const finishedRunners = raceConfig.runners.filter(r => r.finished);
+            const finishedRunners = raceConfig.runners.filter(r => r.finished && !r.withdrawn);
+            const withdrawnRunners = raceConfig.runners.filter(r => r.withdrawn);
             const activeRunners = raceConfig.runners.filter(r => !r.finished);
 
             finishedRunners.sort((a, b) => {
@@ -1270,10 +1720,12 @@
                 return 0;
             });
 
+            const labelOf = (r) => (includeNames && r.name) ? `Pettorale ${r.id} (${r.name})` : `Pettorale ${r.id}`;
+
             if (finishedRunners.length > 0) {
-                message += `ARRIVATI:\n`;
+                message += useMarkdown ? `*ARRIVATI:*\n` : `ARRIVATI:\n`;
                 finishedRunners.forEach((r, index) => {
-                    message += `${index + 1} - Pettorale ${r.id}: ${r.finishTime}\n`;
+                    message += `${index + 1} - ${labelOf(r)}: ${r.finishTime}\n`;
                 });
                 message += `\n`;
             }
@@ -1281,34 +1733,64 @@
             if (activeRunners.length > 0) {
                 activeRunners.sort((a, b) => b.lapsDone - a.lapsDone);
 
-                message += `IN GARA:\n`;
+                message += useMarkdown ? `*IN GARA:*\n` : `IN GARA:\n`;
                 activeRunners.forEach(r => {
                     const lapsRemaining = raceConfig.totalLaps - r.lapsDone;
-                    message += `- Pettorale ${r.id}: mancano ${lapsRemaining} giri\n`;
+                    message += `- ${labelOf(r)}: mancano ${lapsRemaining} giri\n`;
                 });
+                message += `\n`;
             }
 
-            message += `\nGenerato dal Contagiri.`;
+            if (withdrawnRunners.length > 0) {
+                message += useMarkdown ? `*RITIRATI (DNF):*\n` : `RITIRATI (DNF):\n`;
+                withdrawnRunners.forEach(r => {
+                    message += `- ${labelOf(r)}\n`;
+                });
+                message += `\n`;
+            }
 
-            // Clear previous QR code
-            document.getElementById('qrcode-container').innerHTML = '';
+            return message;
+        }
+
+        function generateQRCode() {
+            if (!raceConfig || !raceConfig.runners || raceConfig.runners.length === 0) {
+                alert("Nessuna gara attiva da condividere!");
+                return;
+            }
+
+            const qrContainer = document.getElementById('qrcode-container');
+            const fullMessage = buildShareSummaryText(false, true) + `Generato dal Contagiri.`;
+            const compactMessage = buildShareSummaryText(false, false) + `Generato dal Contagiri.`;
+
+            qrContainer.innerHTML = '';
 
             try {
-                // Generate new QR code
-                new QRCode(document.getElementById("qrcode-container"), {
-                    text: message,
+                new QRCode(qrContainer, {
+                    text: fullMessage,
                     width: 256,
                     height: 256,
                     colorDark : "#000000",
                     colorLight : "#ffffff",
                     correctLevel : QRCode.CorrectLevel.L
                 });
-
-                // Show modal
                 document.getElementById('qr-modal').classList.remove('hidden');
             } catch (e) {
-                console.error("Errore generazione QR:", e);
-                alert("Errore durante la generazione del QR code. Il testo potrebbe essere troppo lungo.");
+                // Fallback compatto senza nomi se il testo supera la capacità del QR
+                qrContainer.innerHTML = '';
+                try {
+                    new QRCode(qrContainer, {
+                        text: compactMessage,
+                        width: 256,
+                        height: 256,
+                        colorDark : "#000000",
+                        colorLight : "#ffffff",
+                        correctLevel : QRCode.CorrectLevel.L
+                    });
+                    document.getElementById('qr-modal').classList.remove('hidden');
+                } catch (e2) {
+                    console.error("Errore generazione QR:", e2);
+                    alert("Errore durante la generazione del QR code. Il testo potrebbe essere troppo lungo.");
+                }
             }
         }
 
@@ -1316,44 +1798,13 @@
             document.getElementById('qr-modal').classList.add('hidden');
         }
 
-function shareToWhatsApp() {
+        function shareToWhatsApp() {
             if (!raceConfig || !raceConfig.runners || raceConfig.runners.length === 0) {
                 alert("Nessuna gara attiva da condividere!");
                 return;
             }
 
-            const distInput = document.getElementById('distance').value;
-            let message = `*Classifica Gara ${distInput}m*\n\n`;
-
-            const finishedRunners = raceConfig.runners.filter(r => r.finished);
-            const activeRunners = raceConfig.runners.filter(r => !r.finished);
-
-            finishedRunners.sort((a, b) => {
-                if (a.finishTime < b.finishTime) return -1;
-                if (a.finishTime > b.finishTime) return 1;
-                return 0;
-            });
-
-            if (finishedRunners.length > 0) {
-                message += `*ARRIVATI:*\n`;
-                finishedRunners.forEach((r, index) => {
-                    message += `${index + 1} - Pettorale ${r.id}: ${r.finishTime}\n`;
-                });
-                message += `\n`;
-            }
-
-            if (activeRunners.length > 0) {
-                activeRunners.sort((a, b) => b.lapsDone - a.lapsDone);
-
-                message += `*IN GARA:*\n`;
-                activeRunners.forEach(r => {
-                    const lapsRemaining = raceConfig.totalLaps - r.lapsDone;
-                    message += `- Pettorale ${r.id}: mancano ${lapsRemaining} giri\n`;
-                });
-            }
-
-            message += `\nGenerato in tempo reale dal Contagiri.`;
-
+            const message = buildShareSummaryText(true, true) + `Generato in tempo reale dal Contagiri.`;
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/?text=${encodedMessage}`, '_blank');
         }
@@ -1364,38 +1815,11 @@ function shareToWhatsApp() {
                 return;
             }
 
-            const distInput = document.getElementById('distance').value || 'sconosciuta';
-            let subject = `Classifica Gara ${distInput}m`;
-            let message = `Classifica Gara ${distInput}m\n\n`;
-
-            const finishedRunners = raceConfig.runners.filter(r => r.finished);
-            const activeRunners = raceConfig.runners.filter(r => !r.finished);
-
-            finishedRunners.sort((a, b) => {
-                if (a.finishTime < b.finishTime) return -1;
-                if (a.finishTime > b.finishTime) return 1;
-                return 0;
-            });
-
-            if (finishedRunners.length > 0) {
-                message += `ARRIVATI:\n`;
-                finishedRunners.forEach((r, index) => {
-                    message += `${index + 1} - Pettorale ${r.id}: ${r.finishTime}\n`;
-                });
-                message += `\n`;
-            }
-
-            if (activeRunners.length > 0) {
-                activeRunners.sort((a, b) => b.lapsDone - a.lapsDone);
-
-                message += `IN GARA:\n`;
-                activeRunners.forEach(r => {
-                    const lapsRemaining = raceConfig.totalLaps - r.lapsDone;
-                    message += `- Pettorale ${r.id}: mancano ${lapsRemaining} giri\n`;
-                });
-            }
-
-            message += `\nGenerato dal Contagiri Atletica.`;
+            const dist = raceConfig.dist || document.getElementById('distance').value || 'sconosciuta';
+            const subject = raceConfig.raceMeeting
+                ? `Classifica Gara ${dist}m - ${raceConfig.raceMeeting}`
+                : `Classifica Gara ${dist}m`;
+            const message = buildShareSummaryText(false, true) + `Generato dal Contagiri Atletica.`;
 
             const mailtoLink = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
             window.location.href = mailtoLink;
@@ -1440,7 +1864,9 @@ function shareToWhatsApp() {
                 card.className = 'runner-lap-card';
 
                 const title = document.createElement('h3');
-                title.textContent = `Pettorale ${runner.id}`;
+                title.textContent = runner.name
+                    ? `Pettorale ${runner.id} — ${runner.name}`
+                    : `Pettorale ${runner.id}`;
                 card.appendChild(title);
 
                 runner.lapTimes.forEach((lap, index) => {
@@ -1497,6 +1923,12 @@ function shareToWhatsApp() {
             tbody.innerHTML = '';
 
             if (!configData || !configData.runners) return;
+
+            const hasAthleteNames = configData.runners.some(r => r.name && r.name.trim() !== '');
+            const thAthlete = document.getElementById('lb-th-athlete');
+            if (thAthlete) {
+                thAthlete.classList.toggle('hidden', !hasAthleteNames);
+            }
 
             // Clone array to sort without mutating original
             let ranked = [...configData.runners];
@@ -1567,6 +1999,12 @@ function shareToWhatsApp() {
 
                 tr.appendChild(tdPos);
                 tr.appendChild(tdBib);
+                if (hasAthleteNames) {
+                    const tdAthlete = document.createElement('td');
+                    tdAthlete.className = 'lb-athlete';
+                    tdAthlete.textContent = runner.name || '-';
+                    tr.appendChild(tdAthlete);
+                }
                 tr.appendChild(tdLaps);
                 tr.appendChild(tdTime);
                 tr.appendChild(tdGap);
@@ -1610,8 +2048,7 @@ function shareToWhatsApp() {
                 document.getElementById('btn-timer-toggle').className = "btn-start";
             }
 
-            document.getElementById('race-info').innerHTML =
-                `<b>Distanza:</b> ${raceConfig.dist}m | <b>Pista:</b> ${raceConfig.type}m | <b>Tot. Giri:</b> ${raceConfig.totalLaps} | <b>Data:</b> ${raceConfig.raceDate || 'non inserito'} ${raceConfig.raceTime ? raceConfig.raceTime : ''} | <b>Meeting:</b> ${raceConfig.raceMeeting || 'non inserito'}`;
+            renderRaceInfoHeader(raceConfig);
 
             // Show UI
             document.getElementById('setup-panel').classList.add('hidden');
@@ -1685,11 +2122,11 @@ function shareToWhatsApp() {
                 const info = document.createElement('div');
                 const meetingStr = archivedRace.raceMeeting || 'non inserito';
                 const raceDateStr = archivedRace.raceDate ? archivedRace.raceDate + (archivedRace.raceTime ? ' ' + archivedRace.raceTime : '') : 'non inserito';
-                info.innerHTML = `<strong>Data Creazione:</strong> ${dateStr} <br>
-                                  <strong>Data Gara:</strong> ${raceDateStr} <br>
-                                  <strong>Meeting:</strong> ${meetingStr} <br>
-                                  <strong>Distanza:</strong> ${archivedRace.dist}m (${archivedRace.type}m pista) <br>
-                                  <strong>Partecipanti:</strong> ${archivedRace.runners.length}`;
+                info.innerHTML = `<strong>Data Creazione:</strong> ${escapeHtml(dateStr)} <br>
+                                  <strong>Data Gara:</strong> ${escapeHtml(raceDateStr)} <br>
+                                  <strong>Meeting:</strong> ${escapeHtml(meetingStr)} <br>
+                                  <strong>Distanza:</strong> ${escapeHtml(archivedRace.dist)}m (${escapeHtml(archivedRace.type)}m pista) <br>
+                                  <strong>Partecipanti:</strong> ${escapeHtml(archivedRace.runners.length)}`;
 
                 const actions = document.createElement('div');
 
@@ -1804,6 +2241,817 @@ function shareToWhatsApp() {
                 section.classList.remove('hidden');
                 renderLapDetailsWithData(archivedRace);
                 section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // ============================================================
+        // IMPORTATORE FIDAL (WISE)
+        // ============================================================
+        const FIDAL_LAST_URL_KEY = 'fidal_last_url';
+        const FIDAL_PROXY_ENDPOINT = './fidal-proxy.php';
+
+        const fidalState = {
+            cache: {},
+            meetingBaseUrl: '',
+            sourceMode: 'risultati', // 'risultati' | 'iscrizioni'
+            meetingMeta: null,
+            races: [],
+            currentRace: null,
+            seriesList: [],
+            selectedSeriesIndex: 0
+        };
+
+        function normalizeFidalUrl(rawUrl) {
+            let cleaned = String(rawUrl || '').trim();
+            if (!cleaned) {
+                throw new Error('Inserisci un link FIDAL valido.');
+            }
+            if (!/^https?:\/\//i.test(cleaned)) {
+                cleaned = 'https://' + cleaned;
+            }
+
+            let parsed;
+            try {
+                parsed = new URL(cleaned);
+            } catch (e) {
+                throw new Error('URL non valido. Controlla di aver copiato il link completo.');
+            }
+
+            const host = parsed.hostname.toLowerCase();
+            if (host !== 'www.fidal.it' && host !== 'fidal.it') {
+                throw new Error('Sono supportati solo link del sito ufficiale FIDAL (www.fidal.it/risultati/...).');
+            }
+
+            const path = parsed.pathname;
+            if (!/^\/risultati\//i.test(path)) {
+                throw new Error('Il link deve puntare alla sezione risultati di un meeting FIDAL (/risultati/...).');
+            }
+
+            const canonicalUrl = 'https://www.fidal.it' + path;
+
+            // Ricava la cartella radice del meeting (es. https://www.fidal.it/risultati/2026/REG41598/)
+            let meetingBasePath = '';
+            const subDirMatch = path.match(/^(\/risultati\/.+?)\/(Risultati|Iscrizioni)\//i);
+            if (subDirMatch) {
+                meetingBasePath = subDirMatch[1] + '/';
+            } else {
+                const rootMatch = path.match(/^(\/risultati\/[^/]+\/[^/]+)\/?/i);
+                if (rootMatch) {
+                    meetingBasePath = rootMatch[1] + '/';
+                } else {
+                    const lastSlash = path.lastIndexOf('/');
+                    meetingBasePath = lastSlash >= 0 ? path.slice(0, lastSlash + 1) : path + '/';
+                }
+            }
+            const meetingBaseUrl = 'https://www.fidal.it' + meetingBasePath;
+
+            if (/\/Risultati\/Gara[^/]*\.html?$/i.test(path)) {
+                return { kind: 'race', mode: 'risultati', targetUrl: canonicalUrl, meetingBaseUrl };
+            }
+            if (/\/Iscrizioni\/Gara[^/]*\.html?$/i.test(path)) {
+                return { kind: 'race', mode: 'iscrizioni', targetUrl: canonicalUrl, meetingBaseUrl };
+            }
+            if (/\/Risultati\/Index[^/]*\.html?$/i.test(path)) {
+                return { kind: 'index', mode: 'risultati', targetUrl: canonicalUrl, meetingBaseUrl };
+            }
+            if (/\/Iscrizioni\/Index[^/]*\.html?$/i.test(path)) {
+                return { kind: 'index', mode: 'iscrizioni', targetUrl: canonicalUrl, meetingBaseUrl };
+            }
+
+            return {
+                kind: 'meeting-root',
+                mode: 'risultati',
+                targetUrl: meetingBaseUrl + 'Risultati/IndexRisultatiPerGara.html',
+                fallbackUrl: meetingBaseUrl + 'Iscrizioni/IndexPerGara.html',
+                meetingBaseUrl
+            };
+        }
+
+        function parseRaceDistance(raceName) {
+            const raw = String(raceName || '').trim();
+            const normalized = raw
+                .toLowerCase()
+                .replace(/(\d)\.(\d{3})(?!\d)/g, '$1$2')
+                .replace(/\s+/g, ' ');
+
+            const isRelay = /\b\d+\s*x\s*\d+/i.test(normalized) || /\bstaffett/i.test(normalized);
+            const isHurdles = /\b\d+\s*(?:m\s*)?(?:hs|ostacoli|ost\.?)\b/i.test(normalized);
+            const isSteeplechase = /\b(?:siepi|steeple)\b/i.test(normalized) || /\b\d{3,4}\s*m?\s*(?:st|sp|sc)\b/i.test(normalized);
+            const isWalk = /\bmarcia\b/i.test(normalized);
+
+            let distance = null;
+            if (!isRelay) {
+                if (/\bmiglio\b/i.test(normalized)) {
+                    distance = 1609;
+                } else {
+                    const kmMatch = normalized.match(/\b(\d+(?:[.,]\d+)?)\s*km\b/i) || normalized.match(/\bkm\s*(\d+(?:[.,]\d+)?)\b/i);
+                    if (kmMatch) {
+                        distance = Math.round(parseFloat(kmMatch[1].replace(',', '.')) * 1000);
+                    } else {
+                        const mMatch = normalized.match(/\b(\d{2,5})\s*(?:m\b|mt\b|metri\b|st\b|sp\b|sc\b|siepi\b|hs\b|ostacoli\b|ost\.?)/i);
+                        if (mMatch) {
+                            distance = parseInt(mMatch[1], 10);
+                        } else {
+                            const plainMatch = normalized.match(/\b(600|800|1000|1200|1500|2000|3000|5000|10000)\b/);
+                            if (plainMatch) {
+                                distance = parseInt(plainMatch[1], 10);
+                            }
+                        }
+                    }
+                }
+            }
+
+            const isMiddleDistance = !isRelay && !isHurdles && (
+                (distance !== null && distance >= 600) ||
+                isSteeplechase ||
+                isWalk ||
+                /\bmiglio\b/i.test(normalized)
+            );
+
+            return { distance, isRelay, isHurdles, isSteeplechase, isWalk, isMiddleDistance };
+        }
+
+        function parseItalianDateTime(text) {
+            const cleaned = String(text || '').replace(/\s+/g, ' ').trim();
+            const months = {
+                gen: '01', feb: '02', mar: '03', apr: '04', mag: '05', giu: '06',
+                lug: '07', ago: '08', set: '09', ott: '10', nov: '11', dic: '12'
+            };
+
+            let raceDate = '';
+            const dateMatch = cleaned.match(/\b(\d{1,2})\s+([a-zà]+)\s+(\d{4})\b/i);
+            if (dateMatch) {
+                const day = dateMatch[1].padStart(2, '0');
+                const monthKey = dateMatch[2].toLowerCase().slice(0, 3);
+                const year = dateMatch[3];
+                if (months[monthKey]) {
+                    raceDate = `${year}-${months[monthKey]}-${day}`;
+                }
+            }
+
+            let raceTime = '';
+            const timeMatch = cleaned.match(/\b(\d{1,2}):(\d{2})\b/);
+            if (timeMatch) {
+                raceTime = `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}`;
+            }
+
+            return { raceDate, raceTime };
+        }
+
+        function extractFidalMeetingMeta(doc) {
+            const header = doc.querySelector('header.blog-header');
+            const title = header && header.querySelector('h4')
+                ? header.querySelector('h4').textContent.replace(/\s+/g, ' ').trim()
+                : '';
+            const subtitle = header && header.querySelector('h5')
+                ? header.querySelector('h5').textContent.replace(/\s+/g, ' ').trim()
+                : '';
+            const org = header && header.querySelector('p')
+                ? header.querySelector('p').textContent.replace(/\s+/g, ' ').trim()
+                : '';
+            const combined = `${title} ${subtitle} ${org}`;
+            const isIndoor = /\b(indoor|pala[a-z0-9]+|al coperto)\b/i.test(combined);
+            return {
+                title: title || 'Meeting FIDAL',
+                subtitle,
+                org,
+                isIndoor,
+                suggestedTrack: isIndoor ? 200 : 400
+            };
+        }
+
+        function parseFidalMeetingIndex(html, pageUrl) {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const meetingMeta = extractFidalMeetingMeta(doc);
+
+            // Trova il pannello "Corse" se presenti tab per specialità
+            let container = null;
+            const navLinks = Array.from(doc.querySelectorAll('#myTab a.nav-link'));
+            const corseTab = navLinks.find(a => /corse|marcia/i.test(a.textContent));
+            if (corseTab) {
+                const href = corseTab.getAttribute('href') || '';
+                if (href.startsWith('#')) {
+                    container = doc.querySelector(href);
+                }
+            }
+            if (!container) {
+                container = doc.querySelector('#g1') || doc;
+            }
+
+            const links = Array.from(container.querySelectorAll('a[href]'));
+            const seenUrls = new Set();
+            const races = [];
+
+            links.forEach(a => {
+                const href = (a.getAttribute('href') || '').trim();
+                if (!/Gara[^/]*\.html?$/i.test(href)) return;
+
+                let resolvedUrl;
+                try {
+                    resolvedUrl = new URL(href, pageUrl).toString();
+                } catch (e) {
+                    return;
+                }
+                if (seenUrls.has(resolvedUrl)) return;
+                seenUrls.add(resolvedUrl);
+
+                const strongEl = a.querySelector('strong');
+                const rawName = (strongEl ? strongEl.textContent : a.textContent).replace(/\s+/g, ' ').trim();
+                if (!rawName) return;
+
+                const parsedDist = parseRaceDistance(rawName);
+                races.push({
+                    name: rawName,
+                    url: resolvedUrl,
+                    distance: parsedDist.distance,
+                    isSteeplechase: parsedDist.isSteeplechase,
+                    isWalk: parsedDist.isWalk,
+                    isMiddleDistance: parsedDist.isMiddleDistance
+                });
+            });
+
+            return { meetingMeta, races };
+        }
+
+        function findSectionMetaForTable(tableEl) {
+            let block = tableEl.closest('.collapse-group') || tableEl.closest('.table-responsive') || tableEl;
+            let prev = block.previousElementSibling;
+            let guard = 0;
+
+            while (prev && guard < 4) {
+                guard++;
+                const h4 = prev.querySelector('p.h4, h4');
+                if (h4) {
+                    const titleText = h4.textContent.replace(/\s+/g, ' ').trim();
+                    const h6 = prev.querySelector('p.h6, h6');
+                    const venueDateRaw = h6 ? h6.textContent.replace(/\s+/g, ' ').trim() : '';
+                    const dt = parseItalianDateTime(venueDateRaw);
+                    return {
+                        title: titleText,
+                        venueDateRaw,
+                        raceDate: dt.raceDate,
+                        raceTime: dt.raceTime
+                    };
+                }
+                // Evita di risalire oltre un'altra tabella
+                if (prev.querySelector && prev.querySelector('table')) break;
+                prev = prev.previousElementSibling;
+            }
+
+            return { title: '', venueDateRaw: '', raceDate: '', raceTime: '' };
+        }
+
+        function parseFidalRacePage(html, pageUrl) {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const meetingMeta = extractFidalMeetingMeta(doc);
+
+            const jumbotronH3 = doc.querySelector('.jumbotron h3');
+            let raceTitle = jumbotronH3 ? jumbotronH3.textContent.replace(/\s+/g, ' ').trim() : '';
+            raceTitle = raceTitle.replace(/\s*-\s*Lista Partecipanti\s*$/i, '').trim();
+
+            const parsedDist = parseRaceDistance(raceTitle);
+
+            // Mappa i tab (es. Batterie / Finale / Serie)
+            const tabLabels = {};
+            const navLinks = Array.from(doc.querySelectorAll('#myTab a.nav-link'));
+            navLinks.forEach(a => {
+                const href = (a.getAttribute('href') || '').trim();
+                if (href.startsWith('#')) {
+                    tabLabels[href.slice(1)] = a.textContent.replace(/\s+/g, ' ').trim();
+                }
+            });
+            const hasMultipleTabs = Object.keys(tabLabels).length > 1;
+
+            const allTables = Array.from(doc.querySelectorAll('table'));
+            const extractedSeries = [];
+
+            allTables.forEach(table => {
+                const headerCells = Array.from(table.querySelectorAll('thead tr th'));
+                if (headerCells.length === 0) return;
+
+                let bibCol = -1;
+                let athleteCol = -1;
+                let clubCol = -1;
+
+                headerCells.forEach((th, idx) => {
+                    const label = th.textContent.replace(/\s+/g, ' ').trim().toLowerCase();
+                    if (bibCol === -1 && (/^pett\.?$/.test(label) || label.includes('pettorale'))) {
+                        bibCol = idx;
+                    } else if (athleteCol === -1 && (label === 'atleta' || label.includes('cognome'))) {
+                        athleteCol = idx;
+                    } else if (clubCol === -1 && (label === 'club' || label.includes('societ'))) {
+                        clubCol = idx;
+                    }
+                });
+
+                if (bibCol === -1) return;
+
+                const tabPane = table.closest('.tab-pane');
+                const tabLabel = tabPane && tabPane.id && tabLabels[tabPane.id] ? tabLabels[tabPane.id] : '';
+
+                const sectionMeta = findSectionMetaForTable(table);
+                let title = sectionMeta.title || (tabLabel || 'Elenco Atleti');
+                if (hasMultipleTabs && tabLabel && !title.toLowerCase().startsWith(tabLabel.toLowerCase())) {
+                    title = `${tabLabel} - ${title}`;
+                }
+
+                const isSummary = /^riepilogo\b/i.test(sectionMeta.title || '');
+
+                const rows = Array.from(table.querySelectorAll('tbody tr'));
+                const athletes = [];
+                const seenBibs = new Set();
+                let missingBibCount = 0;
+
+                rows.forEach(tr => {
+                    const tds = Array.from(tr.children).filter(el => el.tagName === 'TD');
+                    if (tds.length === 0) return;
+                    if (tds.some(td => td.hasAttribute('colspan'))) return;
+                    if (tds.length <= bibCol) return;
+
+                    const rawBib = tds[bibCol].textContent.replace(/\s+/g, '').trim();
+                    const nameCell = athleteCol >= 0 && tds[athleteCol] ? tds[athleteCol] : null;
+                    const nameLink = nameCell ? nameCell.querySelector('a') : null;
+                    const name = (nameLink ? nameLink.textContent : (nameCell ? nameCell.textContent : ''))
+                        .replace(/\s+/g, ' ')
+                        .trim();
+                    const club = clubCol >= 0 && tds[clubCol]
+                        ? tds[clubCol].textContent.replace(/\s+/g, ' ').trim()
+                        : '';
+
+                    if (/^\d+$/.test(rawBib)) {
+                        if (!seenBibs.has(rawBib)) {
+                            seenBibs.add(rawBib);
+                            athletes.push({ bib: rawBib, name, club });
+                        }
+                    } else if (name && !/^passaggi\b/i.test(name)) {
+                        missingBibCount++;
+                    }
+                });
+
+                if (athletes.length > 0 || missingBibCount > 0) {
+                    athletes.sort((a, b) => parseInt(a.bib, 10) - parseInt(b.bib, 10));
+                    extractedSeries.push({
+                        title,
+                        shortTitle: sectionMeta.title ? sectionMeta.title.split(' - ')[0].trim() : title,
+                        venueDateRaw: sectionMeta.venueDateRaw,
+                        raceDate: sectionMeta.raceDate,
+                        raceTime: sectionMeta.raceTime,
+                        isSummary,
+                        athletes,
+                        missingBibCount
+                    });
+                }
+            });
+
+            // Esclude il RIEPILOGO aggregato se esistono serie/batterie/finali distinte
+            const nonSummary = extractedSeries.filter(s => !s.isSummary);
+            const seriesList = nonSummary.length > 0 ? nonSummary : extractedSeries;
+
+            // Rilevamento indoor anche dal luogo delle serie (es. PalaCasali)
+            const venuesText = seriesList.map(s => s.venueDateRaw).join(' ');
+            if (!meetingMeta.isIndoor && /\b(indoor|pala[a-z0-9]+|al coperto)\b/i.test(venuesText)) {
+                meetingMeta.isIndoor = true;
+                meetingMeta.suggestedTrack = 200;
+            }
+
+            return {
+                meetingMeta,
+                raceTitle: raceTitle || 'Gara FIDAL',
+                distance: parsedDist.distance,
+                isSteeplechase: parsedDist.isSteeplechase,
+                seriesList,
+                pageUrl
+            };
+        }
+
+        async function fetchFidalHtml(targetUrl, forceRefresh) {
+            if (!forceRefresh && fidalState.cache[targetUrl]) {
+                return fidalState.cache[targetUrl];
+            }
+
+            if (window.location.protocol === 'file:') {
+                throw new Error('L\'importazione da FIDAL richiede il sito web (con fidal-proxy.php attivo) e non può essere eseguita aprendo il file HTML direttamente in locale (file://).');
+            }
+
+            const proxyUrl = `${FIDAL_PROXY_ENDPOINT}?url=${encodeURIComponent(targetUrl)}`;
+            let response;
+            try {
+                response = await fetch(proxyUrl, { cache: 'no-store' });
+            } catch (e) {
+                throw new Error('Impossibile contattare il proxy locale (fidal-proxy.php). Verifica la connessione o che fidal-proxy.php sia presente sul server.');
+            }
+
+            const contentType = (response.headers.get('content-type') || '').toLowerCase();
+            if (!response.ok) {
+                let errMsg = `Errore nel caricamento da FIDAL (HTTP ${response.status}).`;
+                if (contentType.includes('application/json')) {
+                    try {
+                        const data = await response.json();
+                        if (data && data.error) errMsg = data.error;
+                    } catch (e) { /* usa messaggio default */ }
+                }
+                const err = new Error(errMsg);
+                err.status = response.status;
+                throw err;
+            }
+
+            const html = await response.text();
+            fidalState.cache[targetUrl] = html;
+            return html;
+        }
+
+        function setFidalStatus(message, type) {
+            const box = document.getElementById('fidal-status');
+            if (!message) {
+                box.classList.add('hidden');
+                box.textContent = '';
+                return;
+            }
+            box.textContent = message;
+            box.className = `fidal-status ${type || 'info'}`;
+        }
+
+        function openFidalModal() {
+            const modal = document.getElementById('fidal-modal');
+            modal.classList.remove('hidden');
+
+            const input = document.getElementById('fidal-url-input');
+            if (!input.value) {
+                const savedUrl = localStorage.getItem(FIDAL_LAST_URL_KEY);
+                if (savedUrl) input.value = savedUrl;
+            }
+
+            if (fidalState.seriesList.length > 0 && fidalState.currentRace) {
+                showFidalSeriesStep();
+            } else if (fidalState.races.length > 0) {
+                showFidalRacesStep();
+            } else {
+                setFidalStatus('Incolla il link di un meeting FIDAL (es. IndexRisultatiPerGara.html) oppure direttamente di una singola gara (es. Gara008.html) e clicca Carica.', 'info');
+            }
+        }
+
+        function closeFidalModal(event) {
+            if (event) event.stopPropagation();
+            document.getElementById('fidal-modal').classList.add('hidden');
+        }
+
+        function showFidalRacesStep() {
+            document.getElementById('fidal-step-races').classList.remove('hidden');
+            document.getElementById('fidal-step-series').classList.add('hidden');
+            document.getElementById('fidal-confirm-actions').classList.add('hidden');
+            updateFidalSourceButtons();
+            renderFidalRaceList();
+        }
+
+        function showFidalSeriesStep() {
+            document.getElementById('fidal-step-races').classList.add('hidden');
+            document.getElementById('fidal-step-series').classList.remove('hidden');
+            document.getElementById('fidal-confirm-actions').classList.remove('hidden');
+            document.getElementById('fidal-back-to-races').style.display = fidalState.meetingBaseUrl ? 'inline-block' : 'none';
+        }
+
+        function updateFidalSourceButtons() {
+            document.getElementById('fidal-src-risultati').classList.toggle('active', fidalState.sourceMode === 'risultati');
+            document.getElementById('fidal-src-iscrizioni').classList.toggle('active', fidalState.sourceMode === 'iscrizioni');
+        }
+
+        async function loadFidalFromInput(forceRefresh) {
+            const rawUrl = document.getElementById('fidal-url-input').value.trim();
+            let normalized;
+            try {
+                normalized = normalizeFidalUrl(rawUrl);
+            } catch (err) {
+                setFidalStatus(err.message, 'error');
+                return;
+            }
+
+            localStorage.setItem(FIDAL_LAST_URL_KEY, rawUrl);
+            fidalState.meetingBaseUrl = normalized.meetingBaseUrl;
+            fidalState.sourceMode = normalized.mode;
+
+            if (normalized.kind === 'race') {
+                await loadFidalRacePage(normalized.targetUrl, forceRefresh);
+                return;
+            }
+
+            await loadFidalMeetingIndex(normalized.targetUrl, normalized.mode, forceRefresh, normalized.fallbackUrl || null);
+        }
+
+        async function switchFidalSource(mode) {
+            if (!fidalState.meetingBaseUrl) return;
+            const url = mode === 'iscrizioni'
+                ? fidalState.meetingBaseUrl + 'Iscrizioni/IndexPerGara.html'
+                : fidalState.meetingBaseUrl + 'Risultati/IndexRisultatiPerGara.html';
+            await loadFidalMeetingIndex(url, mode, false, null);
+        }
+
+        async function loadFidalMeetingIndex(indexUrl, mode, forceRefresh, fallbackUrl) {
+            setFidalStatus('Caricamento elenco gare dal meeting FIDAL...', 'info');
+            document.getElementById('fidal-step-races').classList.add('hidden');
+            document.getElementById('fidal-step-series').classList.add('hidden');
+            document.getElementById('fidal-confirm-actions').classList.add('hidden');
+
+            try {
+                const html = await fetchFidalHtml(indexUrl, forceRefresh);
+                const parsed = parseFidalMeetingIndex(html, indexUrl);
+                fidalState.sourceMode = mode;
+                fidalState.meetingMeta = parsed.meetingMeta;
+                fidalState.races = parsed.races;
+                fidalState.currentRace = null;
+                fidalState.seriesList = [];
+
+                document.getElementById('fidal-meeting-title').textContent = parsed.meetingMeta.title + (parsed.meetingMeta.subtitle ? ` — ${parsed.meetingMeta.subtitle}` : '');
+                document.getElementById('fidal-meeting-org').textContent = parsed.meetingMeta.org || '';
+                document.getElementById('fidal-meeting-track-badge').textContent = parsed.meetingMeta.isIndoor ? 'Indoor (200m)' : 'Outdoor (400m)';
+
+                if (parsed.races.length === 0) {
+                    setFidalStatus('Nessuna gara di corsa trovata in questa pagina. Prova a passare a "Iscrizioni" o verifica il link.', 'warn');
+                } else {
+                    setFidalStatus('', 'info');
+                }
+                showFidalRacesStep();
+            } catch (err) {
+                if (fallbackUrl && err.status === 404) {
+                    await loadFidalMeetingIndex(fallbackUrl, 'iscrizioni', forceRefresh, null);
+                    return;
+                }
+                setFidalStatus(err.message, 'error');
+            }
+        }
+
+        function renderFidalRaceList() {
+            const listEl = document.getElementById('fidal-race-list');
+            const showAll = document.getElementById('fidal-show-all-races').checked;
+            const visibleRaces = showAll ? fidalState.races : fidalState.races.filter(r => r.isMiddleDistance);
+
+            document.getElementById('fidal-races-count').textContent =
+                `${visibleRaces.length} di ${fidalState.races.length} gare`;
+
+            listEl.innerHTML = '';
+
+            if (visibleRaces.length === 0) {
+                const emptyDiv = document.createElement('div');
+                emptyDiv.className = 'fidal-status warn';
+                emptyDiv.textContent = fidalState.races.length > 0
+                    ? 'Nessuna gara di mezzofondo (>= 600m) rilevata automaticamente. Spunta "Mostra tutte le corse" per visualizzare l\'elenco completo.'
+                    : 'Nessuna gara disponibile.';
+                listEl.appendChild(emptyDiv);
+                return;
+            }
+
+            visibleRaces.forEach(race => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'fidal-race-item';
+
+                const nameSpan = document.createElement('span');
+                nameSpan.className = 'fidal-race-name';
+                nameSpan.textContent = race.name;
+                btn.appendChild(nameSpan);
+
+                const badgesDiv = document.createElement('div');
+                badgesDiv.style.display = 'flex';
+                badgesDiv.style.gap = '6px';
+
+                if (race.distance) {
+                    const distBadge = document.createElement('span');
+                    distBadge.className = 'fidal-badge';
+                    distBadge.textContent = `${race.distance}m`;
+                    badgesDiv.appendChild(distBadge);
+                }
+                if (race.isSteeplechase) {
+                    const stBadge = document.createElement('span');
+                    stBadge.className = 'fidal-badge steeple';
+                    stBadge.textContent = 'Siepi';
+                    badgesDiv.appendChild(stBadge);
+                }
+                btn.appendChild(badgesDiv);
+
+                btn.onclick = () => loadFidalRacePage(race.url, false);
+                listEl.appendChild(btn);
+            });
+        }
+
+        async function backToFidalRaces() {
+            if (fidalState.races.length > 0) {
+                setFidalStatus('', 'info');
+                showFidalRacesStep();
+                return;
+            }
+            if (fidalState.meetingBaseUrl) {
+                await switchFidalSource(fidalState.sourceMode || 'risultati');
+            }
+        }
+
+        async function loadFidalRacePage(raceUrl, forceRefresh) {
+            setFidalStatus('Caricamento serie e pettorali della gara...', 'info');
+
+            try {
+                const html = await fetchFidalHtml(raceUrl, forceRefresh);
+                const parsed = parseFidalRacePage(html, raceUrl);
+                fidalState.meetingMeta = parsed.meetingMeta;
+                fidalState.currentRace = parsed;
+                fidalState.seriesList = parsed.seriesList;
+                fidalState.selectedSeriesIndex = 0;
+
+                document.getElementById('fidal-selected-race-title').textContent = parsed.raceTitle;
+
+                if (parsed.seriesList.length === 0) {
+                    setFidalStatus('Nessuna serie o elenco atleti trovato in questa pagina FIDAL.', 'warn');
+                    showFidalSeriesStep();
+                    document.getElementById('fidal-series-pills').innerHTML = '';
+                    document.getElementById('fidal-athletes-list').innerHTML = '';
+                    document.getElementById('fidal-confirm-actions').classList.add('hidden');
+                    return;
+                }
+
+                setFidalStatus('', 'info');
+                renderFidalSeriesPills();
+                selectFidalSeries(0);
+                showFidalSeriesStep();
+            } catch (err) {
+                setFidalStatus(err.message, 'error');
+            }
+        }
+
+        function renderFidalSeriesPills() {
+            const container = document.getElementById('fidal-series-pills');
+            container.innerHTML = '';
+
+            fidalState.seriesList.forEach((series, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'fidal-series-pill' + (idx === fidalState.selectedSeriesIndex ? ' active' : '');
+                const parts = [series.shortTitle || series.title];
+                if (series.raceTime) parts.push(series.raceTime);
+                parts.push(`${series.athletes.length} atl.`);
+                btn.textContent = parts.join(' · ');
+                btn.onclick = () => selectFidalSeries(idx);
+                container.appendChild(btn);
+            });
+        }
+
+        function selectFidalSeries(index) {
+            fidalState.selectedSeriesIndex = index;
+            const series = fidalState.seriesList[index];
+            const race = fidalState.currentRace;
+            if (!series || !race) return;
+
+            // Aggiorna pillola attiva
+            const pills = document.querySelectorAll('#fidal-series-pills .fidal-series-pill');
+            pills.forEach((p, i) => p.classList.toggle('active', i === index));
+
+            // Compila parametri rilevati
+            const distInput = document.getElementById('fidal-param-distance');
+            distInput.value = race.distance || document.getElementById('distance').value || 1500;
+
+            const trackSelect = document.getElementById('fidal-param-track');
+            trackSelect.value = String(race.meetingMeta.suggestedTrack || 400);
+
+            onFidalDistanceChange();
+            const steepleCb = document.getElementById('fidal-param-steeple');
+            if (race.isSteeplechase && (parseInt(distInput.value, 10) === 2000 || parseInt(distInput.value, 10) === 3000)) {
+                steepleCb.checked = true;
+            } else {
+                steepleCb.checked = false;
+            }
+            onFidalSteepleToggle();
+
+            document.getElementById('fidal-param-date').value = series.raceDate || '';
+            document.getElementById('fidal-param-time').value = series.raceTime || '';
+
+            const labelParts = [];
+            if (race.meetingMeta && race.meetingMeta.title) labelParts.push(race.meetingMeta.title);
+            if (race.raceTitle) labelParts.push(race.raceTitle);
+            if (fidalState.seriesList.length > 1 && series.shortTitle) labelParts.push(series.shortTitle);
+            document.getElementById('fidal-param-meeting').value = labelParts.join(' - ');
+
+            // Avvisi su pettorali mancanti
+            if (series.athletes.length === 0 && series.missingBibCount > 0) {
+                setFidalStatus(`Trovati ${series.missingBibCount} atleti in questa serie, ma su FIDAL i numeri di pettorale non sono ancora stati assegnati.`, 'warn');
+            } else if (series.missingBibCount > 0) {
+                setFidalStatus(`Attenzione: ${series.missingBibCount} atleti in questa serie non hanno ancora un pettorale numerico su FIDAL e non sono stati inclusi.`, 'warn');
+            } else {
+                setFidalStatus('', 'info');
+            }
+
+            // Renderizza lista atleti con checkbox
+            const listEl = document.getElementById('fidal-athletes-list');
+            listEl.innerHTML = '';
+
+            series.athletes.forEach(athlete => {
+                const row = document.createElement('label');
+                row.className = 'fidal-athlete-row';
+                if (athlete.club) row.title = `${athlete.bib} - ${athlete.name} (${athlete.club})`;
+
+                const cb = document.createElement('input');
+                cb.type = 'checkbox';
+                cb.checked = true;
+                cb.dataset.bib = athlete.bib;
+                cb.dataset.name = athlete.name || '';
+                cb.dataset.club = athlete.club || '';
+                cb.onchange = updateFidalSelectedCount;
+
+                const bibSpan = document.createElement('span');
+                bibSpan.className = 'fidal-athlete-bib';
+                bibSpan.textContent = athlete.bib;
+
+                const nameSpan = document.createElement('span');
+                nameSpan.className = 'fidal-athlete-name';
+                nameSpan.textContent = athlete.name || '(Senza nome)';
+
+                row.appendChild(cb);
+                row.appendChild(bibSpan);
+                row.appendChild(nameSpan);
+                listEl.appendChild(row);
+            });
+
+            updateFidalSelectedCount();
+        }
+
+        function onFidalDistanceChange() {
+            const dist = parseInt(document.getElementById('fidal-param-distance').value, 10);
+            const wrap = document.getElementById('fidal-param-steeple-wrap');
+            const cb = document.getElementById('fidal-param-steeple');
+            if (dist === 2000 || dist === 3000) {
+                wrap.classList.remove('hidden');
+            } else {
+                wrap.classList.add('hidden');
+                cb.checked = false;
+                onFidalSteepleToggle();
+            }
+        }
+
+        function onFidalSteepleToggle() {
+            const isChecked = document.getElementById('fidal-param-steeple').checked;
+            document.getElementById('fidal-param-riviera').disabled = !isChecked;
+            document.getElementById('fidal-param-track').disabled = isChecked;
+        }
+
+        function toggleAllFidalAthletes(checked) {
+            document.querySelectorAll('#fidal-athletes-list input[type="checkbox"]').forEach(cb => {
+                cb.checked = checked;
+            });
+            updateFidalSelectedCount();
+        }
+
+        function updateFidalSelectedCount() {
+            const all = document.querySelectorAll('#fidal-athletes-list input[type="checkbox"]');
+            const selected = document.querySelectorAll('#fidal-athletes-list input[type="checkbox"]:checked');
+            document.getElementById('fidal-selected-count').innerHTML = `<strong>${selected.length}</strong> di ${all.length} atleti selezionati`;
+        }
+
+        function applyFidalSelection(startImmediately) {
+            const checkedBoxes = Array.from(document.querySelectorAll('#fidal-athletes-list input[type="checkbox"]:checked'));
+            if (checkedBoxes.length === 0) {
+                alert('Seleziona almeno un atleta con pettorale valido.');
+                return;
+            }
+
+            const distVal = parseInt(document.getElementById('fidal-param-distance').value, 10);
+            if (!distVal || distVal < 1) {
+                alert('Inserisci una distanza valida (in metri).');
+                return;
+            }
+
+            // Popola mappa atleti importati (pettorale -> nome/club)
+            importedAthletesMap = {};
+            const selectedBibs = [];
+            checkedBoxes.forEach(cb => {
+                const bib = cb.dataset.bib;
+                selectedBibs.push(bib);
+                importedAthletesMap[bib] = {
+                    name: cb.dataset.name || '',
+                    club: cb.dataset.club || ''
+                };
+            });
+
+            // Compila i campi del form principale
+            document.getElementById('bibs').value = selectedBibs.join(', ');
+            document.getElementById('distance').value = distVal;
+            document.getElementById('distance').dispatchEvent(new Event('input'));
+
+            const trackVal = document.getElementById('fidal-param-track').value;
+            document.getElementById('track-type').value = trackVal;
+
+            const isSteeple = document.getElementById('fidal-param-steeple').checked && (distVal === 2000 || distVal === 3000);
+            const mainSteepleCb = document.getElementById('is-steeplechase');
+            if (mainSteepleCb) {
+                mainSteepleCb.checked = isSteeple;
+                if (isSteeple) {
+                    document.getElementById('steeplechase-type').value = document.getElementById('fidal-param-riviera').value;
+                }
+                toggleSteeplechaseOptions();
+            }
+
+            document.getElementById('race-date').value = document.getElementById('fidal-param-date').value || '';
+            document.getElementById('race-time').value = document.getElementById('fidal-param-time').value || '';
+            document.getElementById('race-meeting').value = document.getElementById('fidal-param-meeting').value || '';
+
+            closeFidalModal();
+
+            if (startImmediately) {
+                initRace();
             }
         }
 
