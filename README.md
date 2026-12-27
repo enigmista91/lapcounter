@@ -99,6 +99,12 @@ In sintesi, sei libero di condividere e modificare questo materiale, a condizion
 
 Per maggiori dettagli, consulta il file `LICENSE` incluso in questo repository o visita il [sito ufficiale Creative Commons](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
+## ☕ Supporta il Progetto
+
+Se **Contagiri Atletica** ti è utile in pista e vuoi supportarne lo sviluppo, puoi offrirmi un caffè su PayPal:
+
+[![Offrimi un caffè su PayPal](https://img.shields.io/badge/PayPal-Offrimi%20un%20caff%C3%A8%20%E2%98%95-0070ba?logo=paypal&logoColor=white)](https://paypal.me/MMircoli)
+
 ## 🤝 Contributi
 
 Le Pull Request sono benvenute, tuttavia si prega di notare che **tutte le PR verranno mergiate esclusivamente dall'owner del progetto** dopo un'attenta revisione.
